@@ -48,6 +48,6 @@ There is only one level three structure that transfuses during both full and new
 
 The level 3 structure transfuses diamond blocks.
 
-If it doesn't work, you've likely built the structure wrong. As long as you have The corner blocks above the water in the right place or the lower sea lantern in the level 3 structure. It should tell you which block needs to go where in the structure you're building.
+If it doesn't work, you've likely built the structure wrong. As long as you have the corner blocks above the water in the right place or the lower sea lantern in the level 3 structure. It should tell you which block needs to go where in the structure you're building.
 
 Every leveled structure transfuses all items from every level below.
