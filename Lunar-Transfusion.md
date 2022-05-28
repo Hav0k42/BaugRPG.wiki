@@ -33,6 +33,7 @@ Level 1 structures transfuse:
    Oak Sapling
 
 Level 2 structures look like this:
+
 ![image](https://user-images.githubusercontent.com/48373513/170803922-24f3c55f-c466-45a1-abe4-9c49806ab980.png)
 ![image](https://user-images.githubusercontent.com/48373513/170803946-f9c2c91b-3461-488c-a5de-71cc56abe724.png)
 
