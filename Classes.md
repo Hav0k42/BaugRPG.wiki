@@ -4,7 +4,7 @@ Each race has three classes. One that specializes in offense, one that specializ
 The classes by race are:
 
 Men:
-- Stable Master
+- [Stable Master](https://github.com/Hav0k42/BaugRPG/wiki/Stable_Master)
 - Steeled Armorer
 - Verdant Shepherd
 
