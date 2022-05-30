@@ -1,0 +1,24 @@
+# Classes
+Each race has three classes. One that specializes in offense, one that specializes in defense, and one that specializes in support. 
+
+The classes by race are:
+
+Men:
+- Stable Master
+- Steeled Armorer
+- Verdant Shepherd
+
+Elves:
+- Enchanted Botanist
+- Woodland Craftsman
+- Lunar Artificer
+
+Dwarves:
+- Radiant Metallurgist
+- Arcane Jeweler
+- Gilded Miner
+
+Orcs:
+- Dark Alchemist
+- Enraged Berserker
+- Greedy Scrapper
