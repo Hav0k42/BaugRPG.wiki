@@ -46,7 +46,7 @@ Level 2 structures transfuse:
 There is only one level three structure that transfuses during both full and new moons:
 ![image](https://user-images.githubusercontent.com/48373513/170804022-46966be6-b85b-43b7-9fc3-f3ed3c3360e0.png)
 
-The level 3 structure transfuses diamond blocks.
+The level 3 structure transfuses Diamond Blocks.
 
 If it doesn't work, you've likely built the structure wrong. As long as you have the corner blocks above the water in the right place or the lower sea lantern in the level 3 structure. It should tell you which block needs to go where in the structure you're building.
 
