@@ -1,1 +1,1 @@
-[Main Page](https://github.com/Hav0k42/BaugRPG/wiki)
+[Home Page](https://github.com/Hav0k42/BaugRPG/wiki)
