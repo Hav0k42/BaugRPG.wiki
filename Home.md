@@ -6,4 +6,4 @@ Welcome to the BaugRPG wiki!
 
 [Class information](https://github.com/Hav0k42/BaugRPG/wiki/Classes)
 
-Crafting information
+[Crafting information](https://github.com/Hav0k42/BaugRPG/wiki/Crafting)
