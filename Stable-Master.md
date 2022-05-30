@@ -3,9 +3,9 @@ The Stable Master is the offensive class for the race of Men, specializing in mo
 
 ## Skills
 The Stable Master has three skills:
-- Hermes Hooves: Triples a horse's speed when riding.
-- Mounted Mania: Increases attack damage while mounted.
-- Healthy Horses: Increases a horse's health when riding.
+- Hermes Hooves: Triples a horse's speed when riding. (8 points)
+- Mounted Mania: Increases attack damage while mounted. (9 points)
+- Healthy Horses: Increases a horse's health when riding. (8 points)
 
 ## Items
 ### Basic
