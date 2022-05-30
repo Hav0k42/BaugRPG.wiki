@@ -9,8 +9,22 @@ The Stable Master has three skills:
 
 ## Items
 ### Basic
- - Cordovan Leather
- - Horsehair
- - Sharpened Hoof
- - Horseshoe
- - Morral
+ - Cordovan Leather (Material)
+ - Horsehair (Material)
+ - Sharpened Hoof (Material)
+ - Horseshoe: Decreases the amount of damage horses receive from falling.
+ - Morral: Prevents a horse from wandering.
+
+### Intermediate
+ - Rope (Material)
+ - Tempered Leather (Material)
+ - Spear: Temporarily paralyzes hit enemies when thrown, cannot be enchanted with trident enchantments.
+ - Whistle: Calls your most recently ridden horse to you, if its within hearing range.
+ - Bridle: Increases your horse's jump height.
+
+### Advanced
+ - Cord (Material)
+ - Enriched Leather (Material)
+ - Rugged Sword: Sword that can be charged to be more powerful by holding it in your hand while riding a horse.
+ - Regenerative Horse Armor: Gives your horse increased regeneration.
+ - Emblem of the Stallion: Grants the carrier with speed.
