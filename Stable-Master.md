@@ -7,4 +7,10 @@ The Stable Master has three skills:
 - Mounted Mania: Increases attack damage while mounted.
 - Healthy Horses: Increases a horse's health when riding.
 
-
+## Items
+### Basic
+ - Cordovan Leather
+ - Horsehair
+ - Sharpened Hoof
+ - Horseshoe
+ - Morral
