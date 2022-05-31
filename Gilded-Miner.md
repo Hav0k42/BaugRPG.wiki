@@ -32,4 +32,4 @@ The Gilded Miner has three skills:
 ### Expert
  - Multitool: Mines every block, and can be enchanted with every applicable enchantment to pickaxes, axes, shovels, and hoes.
  - Soulbound Pickaxe: Kept when you die.
- - Soul of the Prospector: Allows you to mine on a 3 by 3 plane.
+ - Soul of the Prospector: Allows you to mine on a 3 by 3 plane. Only usable by Gilded Miners
