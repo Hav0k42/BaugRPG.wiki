@@ -19,6 +19,6 @@ Dwarves:
 - [Gilded Miner](https://github.com/Hav0k42/BaugRPG/wiki/Gilded-Miner)
 
 Orcs:
-- Dark Alchemist
-- Enraged Berserker
-- Greedy Scrapper
+- [Dark Alchemist](https://github.com/Hav0k42/BaugRPG/wiki/Dark-Alchemist)
+- [Enraged Berserker](https://github.com/Hav0k42/BaugRPG/wiki/Enraged-Berserker)
+- [Greedy Scrapper](https://github.com/Hav0k42/BaugRPG/wiki/Greedy-Scrapper)
