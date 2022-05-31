@@ -1,5 +1,5 @@
 # Stable Master
-The Stable Master is the offensive class for the race of Men, specializing in mounted combat.
+The Stable Master is the offensive [class](https://github.com/Hav0k42/BaugRPG/wiki/Classes) for the race of [Men](https://github.com/Hav0k42/BaugRPG/wiki/Races), specializing in mounted combat.
 
 ## Skills
 The Stable Master has three skills:
