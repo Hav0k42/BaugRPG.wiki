@@ -9,7 +9,7 @@ Men:
 - [Verdant Shepherd](https://github.com/Hav0k42/BaugRPG/wiki/Verdant-Shepherd)
 
 Elves:
-- Enchanted Botanist
+- [Enchanted Botanist](https://github.com/Hav0k42/BaugRPG/wiki/Enchanted-Botanist)
 - Woodland Craftsman
 - Lunar Artificer
 
