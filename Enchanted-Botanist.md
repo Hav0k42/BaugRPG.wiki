@@ -11,7 +11,7 @@ The Enchanted Botanist has two skills:
  - Chaff (Material)
  - Assorted Petals (Material)
  - Floral Roots (Material)
- - Floral Transmuter: Clicking flowers will change it's type.
+ - Floral Transmuter: Clicking flowers will change its type.
  - Cactus Greaves: Increases speed on sand when worn.
 
 ### Intermediate
