@@ -5,7 +5,7 @@ The classes by race are:
 
 Men:
 - [Stable Master](https://github.com/Hav0k42/BaugRPG/wiki/Stable-Master)
-- Steeled Armorer
+- [Steeled Armorer](https://github.com/Hav0k42/BaugRPG/wiki/Steeled-Armorer)
 - Verdant Shepherd
 
 Elves:
