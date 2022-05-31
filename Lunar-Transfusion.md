@@ -1,6 +1,6 @@
 # Lunar Transfusion
 
-Lunar Transfusion is an ability learned by the Lunar Artificer that can be used to obtain hard to find items.
+Lunar Transfusion is an ability learned by the [Lunar Artificer](https://github.com/Hav0k42/BaugRPG/wiki/Lunar-Artificer) that can be used to obtain hard to find items.
 
 Lunar Transfusion can be used during the full moon and the new moon and will yield different results.
 
