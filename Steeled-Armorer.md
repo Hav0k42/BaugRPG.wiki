@@ -1,5 +1,5 @@
 # Steeled Armorer
-The Steeled Armorer is the defensive class for the race of Men.
+The Steeled Armorer is the defensive [class](https://github.com/Hav0k42/BaugRPG/wiki/Classes) for the race of [Men](https://github.com/Hav0k42/BaugRPG/wiki/Races), specializing in control and knockback.
 
 ## Skills
 The Steeled Armorer has one skill:
