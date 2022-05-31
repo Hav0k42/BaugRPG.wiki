@@ -2,7 +2,7 @@
 The Enchanted Botanist is the support [class](https://github.com/Hav0k42/BaugRPG/wiki/Classes) for the race of [Elves](https://github.com/Hav0k42/BaugRPG/wiki/Races), specializing in the care of plants.
 
 ## Skills
-The Enchanted Botanist has one skill:
+The Enchanted Botanist has two skills:
 - Efficient Botany: Allows you to replant crops by right-clicking them with a hoe. (10 points)
 - Enchanted Petals: Allows you to consume flowers, each granting a different potion effect. (15 points)
 
