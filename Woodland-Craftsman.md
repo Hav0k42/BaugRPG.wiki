@@ -4,7 +4,7 @@ The Woodland Craftsman is the offensive [class](https://github.com/Hav0k42/BaugR
 ## Skills
 The Woodland Craftsman has two skills:
 - Woodland Absorption: Grants a slow regen that is independent of all related factors. (10 points)
-- Arborated Strike: Recieve a low percent chance to summon an Arborated Strike. (15 points)
+- Arborated Strike: Recieve a low percent chance to summon an Arborated Strike on attack. (15 points)
 
 ## Items
 ### Basic
