@@ -28,3 +28,9 @@ The Stable Master has three skills:
  - Rugged Sword: Sword that can be charged to be more powerful by holding it in your hand while riding a horse.
  - Regenerative Horse Armor: Gives your horse increased regeneration.
  - Emblem of the Stallion: Grants the carrier with speed.
+
+### Expert
+ - Enchanted Whistle: Calls any horse wearing Enchanted Horse Armor from any distance.
+ - Enchanted Horse Armor: Horse must be wearing this armor for the Enchanted Whistle to work.
+ - Soulbound Sword: Kept when you die.
+ - Soul of the Equestrian: Saves you from death, and summons a stampede to counter your attackers. Only usable by the Stable Master.
