@@ -28,5 +28,5 @@ The Arcane Jeweler has one skill:
 
 ### Expert
  - Compressive Wand: Right clicking coal ore will turn it into diamond ore after an extended period of time.
- - Soulbound Crown: Kept on death.
+ - Soulbound Crown: Kept when you die.
  - Soul of the Engraver: Grants fall damage immunity.
