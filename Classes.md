@@ -10,8 +10,8 @@ Men:
 
 Elves:
 - [Enchanted Botanist](https://github.com/Hav0k42/BaugRPG/wiki/Enchanted-Botanist)
-- Woodland Craftsman
-- Lunar Artificer
+- [Woodland Craftsman](https://github.com/Hav0k42/BaugRPG/wiki/Woodland-Craftsman)
+- [Lunar Artificer](https://github.com/Hav0k42/BaugRPG/wiki/Lunar-Artificer)
 
 Dwarves:
 - Radiant Metallurgist
