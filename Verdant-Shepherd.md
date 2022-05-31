@@ -1,5 +1,5 @@
 # Verdant Shepherd
-The Verdant Shepherd is the support class for the race of Men, specializing in the care of animals.
+The Verdant Shepherd is the support [class](https://github.com/Hav0k42/BaugRPG/wiki/Classes) for the race of [Men](https://github.com/Hav0k42/BaugRPG/wiki/Races), specializing in the care of animals.
 
 ## Skills
 The Verdant Shepherd has one skill:
