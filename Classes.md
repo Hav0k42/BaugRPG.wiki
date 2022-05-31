@@ -14,9 +14,9 @@ Elves:
 - [Lunar Artificer](https://github.com/Hav0k42/BaugRPG/wiki/Lunar-Artificer)
 
 Dwarves:
-- Radiant Metallurgist
-- Arcane Jeweler
-- Gilded Miner
+- [Radiant Metallurgist](https://github.com/Hav0k42/BaugRPG/wiki/Radiant-Metallurgist)
+- [Arcane Jeweler](https://github.com/Hav0k42/BaugRPG/wiki/Arcane-Jeweler)
+- [Gilded Miner](https://github.com/Hav0k42/BaugRPG/wiki/Gilded-Miner)
 
 Orcs:
 - Dark Alchemist
