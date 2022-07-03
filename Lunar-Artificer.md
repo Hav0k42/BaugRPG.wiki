@@ -30,6 +30,6 @@ The Lunar Artificer has three skills:
  - Staff of Balance: Shoots a bolt that judges the player it hits. If the player is considered evil, they will receive wither. If the player is considered oppressed, they will receive levitation.
 
 ### Expert
- - Astral Wrench: Used to link astral teleporter pads.
+ - [Astral Wrench](https://github.com/Hav0k42/BaugRPG/wiki/Astral-Wrench): Used to link astral teleporter pads.
  - Soulbound Elytra: Kept when you die.
  - Soul of the Astrologer: Grants the carrier permanent night vision, and all entities will appear as though they are glowing. Only usable by Lunar Artificers.
